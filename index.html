@@ -1,227 +1,317 @@
 <!doctype html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Rızgar Ozan — Software Engineer</title>
-    <meta
-      name="description"
-      content="Rızgar Ozan — Software Engineer (C#/.NET, Go, C++, Python). Portföy, CV, LinkedIn, GitHub ve tek dokunuşla rehbere kaydet."
-    />
-    <meta name="theme-color" content="#0a0b0d" />
-    <link rel="canonical" href="https://rizgarozan.github.io/card/" />
-    <meta property="og:title" content="Rızgar Ozan — Software Engineer" />
-    <meta
-      property="og:description"
-      content="Bilmediğim bir konu söyleyin — 2 günde çalışan proje çıkarır, 3. gün anlatacak hale gelirim."
-    />
-    <meta property="og:type" content="profile" />
-    <meta property="og:url" content="https://rizgarozan.github.io/card/" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121417'/%3E%3Crect x='0' y='0' width='32' height='3' fill='%23e07b39'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' fill='%23f3f1ed' font-family='monospace' font-size='13' font-weight='600'%3ERO%3C/text%3E%3C/svg%3E"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="card-pass" id="card-pass">
-      <div class="pass-inner">
-        <header class="pass-header">
-          <div class="header-top">
-            <h1 class="name">Rızgar Ozan</h1>
-            <div class="header-tools">
-              <button
-                type="button"
-                class="tool-btn"
-                id="btn-qr"
-                aria-label="QR kodu göster"
-                title="QR"
-              >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
-                  <rect x="3" y="3" width="7" height="7" />
-                  <rect x="14" y="3" width="7" height="7" />
-                  <rect x="3" y="14" width="7" height="7" />
-                  <path d="M14 14h3v3h-3zM20 14v3M14 20h7" />
-                </svg>
-                <span>QR</span>
-              </button>
-              <button type="button" class="tool-btn" id="btn-lang" aria-label="Switch language to English">
-                EN
-              </button>
-            </div>
-          </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#efe9dd">
+<title>Rızgar Ozan — Software Engineer</title>
+<meta name="description" content="Rızgar Ozan — Software Engineer (C#/.NET, Go, C++, Python). Portföy, CV, LinkedIn, GitHub ve tek dokunuşla rehbere kaydet.">
+<link rel="canonical" href="https://rizgarozan.github.io/card/">
+<meta property="og:title" content="Rızgar Ozan — Software Engineer">
+<meta property="og:description" content="Bilmediğim bir konu söyleyin — 2 günde çalışan proje çıkarır, 3. gün anlatacak hale gelirim.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://rizgarozan.github.io/card/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23b8361f'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23fbf8f1' font-family='Georgia,serif' font-size='15' font-weight='600'%3ERO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+  :root {
+    --wall: #efe9dd;
+    --card: #fbf8f1;
+    --ink: #25211d;
+    --muted: #625950;
+    --rule: #d6ccbb;
+    --shu: #a9321c;
+    --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    background: var(--wall);
+    color: var(--ink);
+    font: 400 16px/1.55 var(--serif);
+    font-optical-sizing: auto;
+    padding: max(64px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left));
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 1.5px solid var(--ink); outline-offset: 3px; }
 
-          <p class="role" data-i18n="role">Software Engineer · C#/.NET, Go, C++, Python</p>
-          <p class="meta-line">
-            <span class="meta-dot" aria-hidden="true"></span>
-            <span data-i18n="meta">Hacettepe '27 · Ankara</span>
-          </p>
-        </header>
+  .wall { max-width: 21.5rem; margin: 0 auto; }
 
-        <section class="statement-band" aria-label="Öne çıkan notlar">
-          <div class="statement-item">
-            <span class="statement-label" data-i18n="edgeLabel">En büyük yetenek</span>
-            <p class="statement-text" data-i18n="edgeText">
-              Bilmediğim bir konu söyleyin — 2 günde çalışan proje çıkarır, 3. gün anlatacak hale gelirim.
-            </p>
-          </div>
-          <div class="statement-item">
-            <span class="statement-label" data-i18n="claimLabel">Not</span>
-            <p class="statement-text statement-claim" data-i18n="claimText">
-              Görebileceğiniz en iyi ikinci adayım. Benden iyi bir kişi çıkabilir; iki kişi çıkmaz.
-            </p>
-          </div>
-        </section>
+  .caps {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
 
-        <section class="action-band" aria-label="Hızlı iletişim">
-          <a
-            class="action-btn action-primary"
-            href="rizgar-ozan.vcf"
-            download="Rizgar_Ozan.vcf"
-          >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-              <circle cx="9" cy="7" r="4" />
-              <line x1="19" y1="8" x2="19" y2="14" />
-              <line x1="22" y1="11" x2="16" y2="11" />
-            </svg>
-            <span data-i18n="saveBtn">Rehbere kaydet</span>
-          </a>
+  /* The placard */
+  .placard {
+    background: var(--card);
+    border: 1px solid rgba(30, 28, 25, .07);
+    box-shadow: 0 1px 1px rgba(30, 28, 25, .05), 0 14px 22px -20px rgba(30, 28, 25, .45);
+    padding: 28px 26px 0;
+  }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .seal { flex: none; width: 54px; height: 54px; margin-top: 2px; transform: rotate(-2deg); }
+  h1 { margin: 0; font-size: 28px; font-weight: 500; line-height: 1.15; letter-spacing: .005em; }
+  .origin { margin: 2px 0 0; font-size: 15px; color: var(--muted); }
+  .work { margin: 18px 0 0; font-size: 17px; font-style: italic; line-height: 1.3; }
+  .medium { margin: 2px 0 0; font-size: 15px; color: var(--muted); }
+  .proof { margin: 2px 0 0; font-size: 15px; }
 
-          <button
-            type="button"
-            class="action-btn action-secondary"
-            id="btn-copy-email"
-            data-copied="false"
-          >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2" />
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-            </svg>
-            <span id="copy-email-label" data-i18n="copyBtn">E-posta kopyala</span>
-          </button>
-        </section>
+  .text { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  .text h2 { margin: 0 0 4px; }
+  .text p { margin: 0; font-size: 15.5px; line-height: 1.58; hyphens: manual; }
+  .text p:first-of-type { font-size: 18px; line-height: 1.45; }
+  .text p + h2 { margin-top: 16px; }
 
-        <nav aria-label="Bağlantılar">
-          <ul class="link-list">
-            <li>
-              <a class="link-row" href="https://rizgarozan.github.io" target="_blank" rel="noopener noreferrer">
-                <span class="link-left">
-                  <svg class="link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="M2 12h20" />
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                  </svg>
-                  <span class="link-copy">
-                    <span class="link-title" data-i18n="portfolioTitle">Portföy</span>
-                    <span class="link-note" data-i18n="portfolioNote">Seçili projeler ve teknik yazılar</span>
-                  </span>
-                </span>
-                <svg class="link-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </a>
-            </li>
+  .actions {
+    margin: 26px -26px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--rule);
+  }
+  .actions a, .actions button {
+    min-height: 50px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 6px 8px;
+    font: 500 12px/1.2 var(--serif);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    color: var(--ink);
+    background: transparent;
+    border: 0; border-radius: 0;
+    cursor: pointer;
+    transition: background-color .2s ease;
+  }
+  .actions a { background: var(--ink); color: var(--card); }
+  .actions button { border-left: 1px solid var(--rule); }
+  .actions a:hover, .actions a:active { background: var(--shu); color: var(--card); }
+  .actions button:hover { background: #f3eee3; color: var(--ink); }
+  .actions :focus-visible { outline-offset: -4px; }
+  .actions a:focus-visible { outline-color: var(--card); }
 
-            <li>
-              <a class="link-row" href="https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf" target="_blank" rel="noopener noreferrer">
-                <span class="link-left">
-                  <svg class="link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <polyline points="14 2 14 8 20 8" />
-                    <line x1="8" y1="13" x2="16" y2="13" />
-                    <line x1="8" y1="17" x2="13" y2="17" />
-                  </svg>
-                  <span class="link-copy">
-                    <span class="link-title" data-i18n="cvTitle">CV (PDF)</span>
-                    <span class="link-note" data-i18n="cvNote">Tek sayfa, güncel özgeçmiş</span>
-                  </span>
-                </span>
-                <svg class="link-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </a>
-            </li>
+  /* Further reading, on the wall below */
+  .reading { margin-top: 56px; }
+  .reading h2 { margin: 0 0 6px; }
+  .reading ol { list-style: none; margin: 0; padding: 0; }
+  .reading li { border-bottom: 1px solid var(--rule); }
+  .reading ol a {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 12px;
+    min-height: 56px;
+    padding: 11px 0 10px;
+    text-decoration: none;
+  }
+  .reading .t { font-size: 17px; line-height: 1.3; }
+  .reading .d { grid-column: 1; font-size: 14px; line-height: 1.4; color: var(--muted); }
+  .reading .arrow { grid-column: 2; grid-row: 1; color: var(--muted); }
+  .reading .arrow svg { display: inline-block; width: 11px; height: 11px; }
+  .reading ol a:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
-            <li>
-              <a class="link-row" href="https://www.linkedin.com/in/rizgarozan/" target="_blank" rel="noopener noreferrer">
-                <span class="link-left">
-                  <svg class="link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                    <rect x="2" y="9" width="4" height="12" />
-                    <circle cx="4" cy="4" r="2" />
-                  </svg>
-                  <span class="link-copy">
-                    <span class="link-title" data-i18n="linkedinTitle">LinkedIn</span>
-                    <span class="link-note" data-i18n="linkedinNote">Barko Elektronik staj ve iletişim</span>
-                  </span>
-                </span>
-                <svg class="link-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </a>
-            </li>
+  .demos { margin-top: 26px; }
+  .demos h3 { margin: 0; }
+  .demos ul { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-wrap: wrap; }
+  .demos li { display: flex; align-items: center; }
+  .demos li + li::before { content: "·"; color: var(--muted); padding: 0 2px; }
+  .demos a {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px;
+    font-size: 16px; font-style: italic;
+    text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: 4px;
+  }
+  .demos li:first-child a { padding-left: 0; }
+  .demos a:hover { text-decoration-color: var(--ink); }
 
-            <li>
-              <a class="link-row" href="https://github.com/RizgarOzan" target="_blank" rel="noopener noreferrer">
-                <span class="link-left">
-                  <svg class="link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-                    <path d="M9 18c-4.51 2-5-2-7-2" />
-                  </svg>
-                  <span class="link-copy">
-                    <span class="link-title" data-i18n="githubTitle">GitHub</span>
-                    <span class="link-note" data-i18n="githubNote">167 merged OSS PR · 44 dış repo</span>
-                  </span>
-                </span>
-                <svg class="link-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </a>
-            </li>
-          </ul>
-        </nav>
+  .lang {
+    position: absolute; top: max(10px, env(safe-area-inset-top)); right: max(16px, env(safe-area-inset-right));
+    min-width: 44px; min-height: 44px; padding: 0 12px;
+    background: none; border: 0; cursor: pointer;
+    font-family: var(--serif);
+  }
+  .lang:hover { color: var(--ink); }
 
-        <footer class="footer-band">
-          <span class="footer-label" data-i18n="demosLabel">Canlı demo</span>
-          <div class="demo-links">
-            <a class="demo-link" href="https://rizgarozan.github.io/nobet/" target="_blank" rel="noopener noreferrer">Nöbet</a>
-            <a class="demo-link" href="https://rizgarozan.github.io/wavebench/" target="_blank" rel="noopener noreferrer">WaveBench</a>
-            <a class="demo-link" href="https://rizgarozan.github.io/lockstep-tactics/" target="_blank" rel="noopener noreferrer">Lockstep</a>
-          </div>
-        </footer>
+  @media (min-width: 720px) {
+    body { padding-top: max(18vh, 96px); }
+    .wall { max-width: 22.5rem; }
+    .reading { margin-top: 72px; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .placard { animation: hang .7s cubic-bezier(.2, .7, .2, 1) both; }
+    @keyframes hang { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+<button type="button" class="lang caps" id="lang" aria-label="Switch language to English">EN</button>
+<main class="wall">
+  <article class="placard">
+    <div class="head">
+      <div>
+        <h1>Rızgar Ozan</h1>
+        <p class="origin" data-i18n="meta">Hacettepe '27 · Ankara</p>
       </div>
-    </main>
+      <svg class="seal" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="hanko-ink" x="-8%" y="-8%" width="116%" height="116%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="2" seed="11" result="warp"/>
+            <feDisplacementMap in="SourceGraphic" in2="warp" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="4" result="grain"/>
+            <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -16 0 0 0 11.1" result="keep"/>
+            <feComposite in="rough" in2="keep" operator="in"/>
+          </filter>
+          <mask id="hanko-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+            <rect width="100" height="100" fill="#fff"/>
+            <g fill="#000" stroke="#000" stroke-width="1.6" stroke-linejoin="round"
+               font-family="Newsreader, Georgia, serif" font-weight="500" font-size="50" text-anchor="middle">
+              <text x="50" y="46">R</text>
+              <text x="50" y="87">O</text>
+            </g>
+          </mask>
+        </defs>
+        <g filter="url(#hanko-ink)">
+          <rect x="7" y="7" width="86" height="86" rx="3" fill="#b8361f" mask="url(#hanko-cut)"/>
+        </g>
+      </svg>
+    </div>
+    <p class="work" lang="en">Software Engineer</p>
+    <p class="medium" lang="en">C# / .NET, Go, C++, Python</p>
+    <p class="proof" data-i18n="githubNote">167 merged OSS PR · 44 dış repo</p>
 
-    <dialog class="qr-dialog" id="qr-dialog" aria-labelledby="qr-dialog-title">
-      <div class="qr-dialog-inner">
-        <div class="qr-dialog-head">
-          <h2 class="qr-dialog-title" id="qr-dialog-title" data-i18n="qrTitle">Kartı paylaş</h2>
-          <button type="button" class="dialog-close" id="btn-qr-close" aria-label="Kapat">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-              <path d="M18 6 6 18M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-        <div class="qr-frame">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code for https://rizgarozan.github.io/card/"><rect width="33" height="33" fill="#ffffff"/><path fill="#0b0c0e" d="M2,2h7v1h-7zM11,2h1v1h-1zM13,2h1v1h-1zM15,2h1v1h-1zM18,2h4v1h-4zM24,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM13,3h2v1h-2zM16,3h4v1h-4zM21,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM11,4h1v1h-1zM15,4h2v1h-2zM18,4h1v1h-1zM20,4h1v1h-1zM24,4h1v1h-1zM26,4h3v1h-3zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM11,5h2v1h-2zM14,5h4v1h-4zM20,5h3v1h-3zM24,5h1v1h-1zM26,5h3v1h-3zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h1v1h-1zM16,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h3v1h-3zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM14,7h2v1h-2zM19,7h4v1h-4zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h7v1h-7zM15,9h2v1h-2zM18,9h4v1h-4zM2,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM12,10h1v1h-1zM16,10h4v1h-4zM21,10h2v1h-2zM26,10h1v1h-1zM29,10h1v1h-1zM4,11h1v1h-1zM7,11h1v1h-1zM10,11h3v1h-3zM16,11h2v1h-2zM19,11h1v1h-1zM22,11h3v1h-3zM27,11h1v1h-1zM30,11h1v1h-1zM3,12h4v1h-4zM8,12h3v1h-3zM13,12h3v1h-3zM19,12h2v1h-2zM24,12h2v1h-2zM28,12h3v1h-3zM2,13h1v1h-1zM4,13h1v1h-1zM6,13h2v1h-2zM9,13h1v1h-1zM14,13h1v1h-1zM18,13h2v1h-2zM22,13h1v1h-1zM29,13h1v1h-1zM2,14h4v1h-4zM8,14h1v1h-1zM13,14h1v1h-1zM17,14h4v1h-4zM22,14h3v1h-3zM27,14h1v1h-1zM29,14h2v1h-2zM6,15h1v1h-1zM9,15h1v1h-1zM11,15h3v1h-3zM15,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM3,16h2v1h-2zM6,16h4v1h-4zM11,16h2v1h-2zM14,16h1v1h-1zM16,16h1v1h-1zM18,16h2v1h-2zM22,16h1v1h-1zM24,16h1v1h-1zM27,16h1v1h-1zM29,16h2v1h-2zM4,17h1v1h-1zM7,17h1v1h-1zM9,17h11v1h-11zM22,17h6v1h-6zM29,17h1v1h-1zM2,18h1v1h-1zM4,18h2v1h-2zM8,18h5v1h-5zM14,18h1v1h-1zM16,18h1v1h-1zM18,18h2v1h-2zM21,18h5v1h-5zM27,18h1v1h-1zM29,18h2v1h-2zM3,19h2v1h-2zM7,19h1v1h-1zM9,19h1v1h-1zM11,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM23,19h2v1h-2zM27,19h2v1h-2zM30,19h1v1h-1zM2,20h1v1h-1zM7,20h2v1h-2zM11,20h2v1h-2zM14,20h2v1h-2zM18,20h1v1h-1zM20,20h1v1h-1zM22,20h2v1h-2zM25,20h2v1h-2zM29,20h2v1h-2zM3,21h2v1h-2zM6,21h1v1h-1zM9,21h4v1h-4zM14,21h1v1h-1zM19,21h2v1h-2zM22,21h1v1h-1zM24,21h4v1h-4zM29,21h1v1h-1zM2,22h1v1h-1zM4,22h3v1h-3zM8,22h1v1h-1zM11,22h4v1h-4zM19,22h1v1h-1zM21,22h6v1h-6zM10,23h1v1h-1zM13,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM21,23h2v1h-2zM26,23h1v1h-1zM28,23h3v1h-3zM2,24h7v1h-7zM12,24h1v1h-1zM14,24h1v1h-1zM16,24h1v1h-1zM19,24h1v1h-1zM21,24h2v1h-2zM24,24h1v1h-1zM26,24h2v1h-2zM29,24h2v1h-2zM2,25h1v1h-1zM8,25h1v1h-1zM12,25h1v1h-1zM15,25h3v1h-3zM19,25h2v1h-2zM22,25h1v1h-1zM26,25h2v1h-2zM29,25h2v1h-2zM2,26h1v1h-1zM4,26h3v1h-3zM8,26h1v1h-1zM10,26h5v1h-5zM16,26h1v1h-1zM18,26h3v1h-3zM22,26h5v1h-5zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h3v1h-3zM8,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM25,27h2v1h-2zM28,27h3v1h-3zM2,28h1v1h-1zM4,28h3v1h-3zM8,28h1v1h-1zM10,28h2v1h-2zM13,28h1v1h-1zM16,28h1v1h-1zM19,28h1v1h-1zM22,28h2v1h-2zM25,28h3v1h-3zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM11,29h1v1h-1zM19,29h8v1h-8zM29,29h1v1h-1zM2,30h7v1h-7zM10,30h1v1h-1zM12,30h4v1h-4zM18,30h2v1h-2zM21,30h2v1h-2zM26,30h2v1h-2zM29,30h2v1h-2z"/></svg>
-        </div>
-        <p class="qr-url">rizgarozan.github.io/card</p>
-      </div>
-    </dialog>
+    <div class="text">
+      <h2 class="caps" data-i18n="edgeLabel">En büyük yetenek</h2>
+      <p data-i18n="edgeText">Bilmediğim bir konu söyleyin — 2 günde çalışan proje çıkarır, 3. gün anlatacak hale gelirim.</p>
+      <h2 class="caps" data-i18n="claimLabel">Not</h2>
+      <p data-i18n="claimText">Görebileceğiniz en iyi ikinci adayım. Benden iyi bir kişi çıkabilir; iki kişi çıkmaz.</p>
+    </div>
 
-    <div class="sr-only" id="live-status" aria-live="polite"></div>
-    <script type="module" src="app.js"></script>
-  </body>
+    <div class="actions">
+      <a href="rizgar-ozan.vcf" download="Rizgar_Ozan.vcf" data-i18n="saveBtn">Rehbere kaydet</a>
+      <button type="button" id="copy"><span aria-live="polite">E-posta kopyala</span></button>
+    </div>
+  </article>
+
+  <nav class="reading" aria-labelledby="reading-h">
+    <h2 class="caps" id="reading-h" data-i18n="readingLabel">İleri okuma</h2>
+    <ol>
+      <li><a href="https://rizgarozan.github.io" target="_blank" rel="noopener noreferrer"><span class="t" data-i18n="portfolioTitle">Portföy</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"><path d="M2 8 8 2M3.5 2H8v4.5"/></svg></span><span class="d" data-i18n="portfolioNote">Seçili projeler ve teknik yazılar</span></a></li>
+      <li><a href="https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf" target="_blank" rel="noopener noreferrer"><span class="t">CV (PDF)</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"><path d="M2 8 8 2M3.5 2H8v4.5"/></svg></span><span class="d" data-i18n="cvNote">Tek sayfa, güncel özgeçmiş</span></a></li>
+      <li><a href="https://www.linkedin.com/in/rizgarozan/" target="_blank" rel="noopener noreferrer"><span class="t" lang="en">LinkedIn</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"><path d="M2 8 8 2M3.5 2H8v4.5"/></svg></span><span class="d" data-i18n="linkedinNote">Barko Elektronik staj ve iletişim</span></a></li>
+      <li><a href="https://github.com/RizgarOzan" target="_blank" rel="noopener noreferrer"><span class="t" lang="en">GitHub</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"><path d="M2 8 8 2M3.5 2H8v4.5"/></svg></span><span class="d" data-i18n="githubNote">167 merged OSS PR · 44 dış repo</span></a></li>
+    </ol>
+
+    <div class="demos">
+      <h3 class="caps" data-i18n="demosLabel">Canlı demo</h3>
+      <ul>
+        <li><a href="https://rizgarozan.github.io/nobet/" target="_blank" rel="noopener noreferrer">Nöbet</a></li>
+        <li><a href="https://rizgarozan.github.io/wavebench/" target="_blank" rel="noopener noreferrer" lang="en">WaveBench</a></li>
+        <li><a href="https://rizgarozan.github.io/lockstep-tactics/" target="_blank" rel="noopener noreferrer" lang="en">Lockstep</a></li>
+      </ul>
+    </div>
+  </nav>
+
+</main>
+
+<script>
+  (function () {
+    var COPY = {
+      tr: {
+        meta: "Hacettepe '27 · Ankara",
+        edgeLabel: "En büyük yetenek",
+        edgeText: "Bilmediğim bir konu söyleyin — 2 günde çalışan proje çıkarır, 3. gün anlatacak hale gelirim.",
+        claimLabel: "Not",
+        claimText: "Görebileceğiniz en iyi ikinci adayım. Benden iyi bir kişi çıkabilir; iki kişi çıkmaz.",
+        saveBtn: "Rehbere kaydet",
+        copyBtn: "E-posta kopyala",
+        copiedBtn: "Kopyalandı",
+        readingLabel: "İleri okuma",
+        portfolioTitle: "Portföy",
+        portfolioNote: "Seçili projeler ve teknik yazılar",
+        cvNote: "Tek sayfa, güncel özgeçmiş",
+        linkedinNote: "Barko Elektronik staj ve iletişim",
+        githubNote: "167 merged OSS PR · 44 dış repo",
+        demosLabel: "Canlı demo",
+        langToggle: "EN",
+        langAria: "Switch language to English"
+      },
+      en: {
+        meta: "Hacettepe '27 · Ankara, TR",
+        edgeLabel: "Core edge",
+        edgeText: "Name a domain I don't know — working project in 2 days, ready to defend the architecture on day 3.",
+        claimLabel: "Fair warning",
+        claimText: "The second-best candidate you'll meet. One person might beat me; two won't.",
+        saveBtn: "Save contact",
+        copyBtn: "Copy email",
+        copiedBtn: "Copied",
+        readingLabel: "Further reading",
+        portfolioTitle: "Portfolio",
+        portfolioNote: "Selected projects and engineering notes",
+        cvNote: "One-page resume",
+        linkedinNote: "Barko Elektronik internship and messages",
+        githubNote: "167 merged OSS PRs · 44 external repos",
+        demosLabel: "Live demos",
+        langToggle: "TR",
+        langAria: "Dili Türkçeye çevir"
+      }
+    };
+    var EMAIL = "rizgarozan7@gmail.com";
+    var btn = document.getElementById("copy");
+    var label = btn.querySelector("span");
+    var langBtn = document.getElementById("lang");
+    var timer;
+    var lang = initialLang();
+
+    function initialLang() {
+      var param = new URLSearchParams(location.search).get("lang");
+      if (param === "en" || param === "tr") return param;
+      try {
+        var saved = localStorage.getItem("card-lang");
+        if (saved === "en" || saved === "tr") return saved;
+      } catch (e) {}
+      return (navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en";
+    }
+
+    function applyLang() {
+      var t = COPY[lang];
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        el.textContent = t[el.getAttribute("data-i18n")];
+      });
+      clearTimeout(timer);
+      label.textContent = t.copyBtn;
+      langBtn.textContent = t.langToggle;
+      langBtn.setAttribute("aria-label", t.langAria);
+    }
+
+    langBtn.addEventListener("click", function () {
+      lang = lang === "tr" ? "en" : "tr";
+      try { localStorage.setItem("card-lang", lang); } catch (e) {}
+      applyLang();
+    });
+
+    btn.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(EMAIL);
+        label.textContent = COPY[lang].copiedBtn;
+        clearTimeout(timer);
+        timer = setTimeout(function () { label.textContent = COPY[lang].copyBtn; }, 2000);
+      } catch (e) {
+        location.href = "mailto:" + EMAIL;
+      }
+    });
+
+    applyLang();
+  })();
+</script>
+</body>
 </html>
