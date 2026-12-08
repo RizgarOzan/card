@@ -3,6 +3,7 @@ VERSION:3.0
 N;CHARSET=UTF-8:Ozan;Rızgar;;;
 FN;CHARSET=UTF-8:Rızgar Ozan
 TITLE;CHARSET=UTF-8:Software Engineer
+TEL;TYPE=CELL,VOICE,PREF:+905393178480
 EMAIL;TYPE=INTERNET,PREF:rizgarozan7@gmail.com
 URL:https://rizgarozan.github.io/card/
 URL;TYPE=Portfolio:https://rizgarozan.github.io
